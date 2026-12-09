@@ -1,3 +1,10 @@
 .venv/
 __pycache__
 Face_Dataset
+IIT_DB_selectie
+palatulculturii.webp
+*.webp
+Brain Tumor Segmentation/
+*.pth
+Lab4/training_curves*.png
+Lab4/segmentation_results*.png
